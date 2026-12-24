@@ -2,7 +2,7 @@
 <h3 align="center">Full-Stack Web Developer · PHP · JavaScript · MySQL</h3>
 
 <p align="center">
-  I build business systems that real organizations run on: ERPs, billing, e-learning and payments.<br>
+  I build business systems that real organizations run on: billing, e-learning, marketplaces and payments.<br>
   3+ years shipping production web applications from database design to user interface.
 </p>
 
@@ -28,7 +28,6 @@ Most of my professional work is in private repositories. Code is available to di
 
 | System | What it does |
 |---|---|
-| **ERP platform** | Multi-module business management: inventory, sales, finance, users & roles |
 | **E-learning platform** | Courses, lessons, enrolment and student progress tracking |
 | **Online marketplace** | Multi-vendor product listings, orders and customer management |
 | **Payment integration** | Chapa payment gateway integration for PHP applications (Ethiopian payments) |
@@ -55,6 +54,6 @@ Most of my professional work is in private repositories. Code is available to di
 
 - Building production apps with **Laravel**
 - Open to **full-stack roles**, local or **remote**
-- Happy to talk about ERP, billing and payment systems
+- Happy to talk about billing and payment systems
 
 <p align="center"><i>Let's build something useful together.</i></p>
